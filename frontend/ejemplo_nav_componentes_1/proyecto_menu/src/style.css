@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f4f4f4;
+}
+
+.menu {
+  background-color: #222;
+  color: white;
+  padding: 15px;
+}
+
+.menu ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: orange;
+}
+
+.pagina {
+  padding: 30px;
+}
